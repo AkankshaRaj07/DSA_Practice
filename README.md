@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Binary Tree
 |  |
 | ------- |
@@ -773,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1398,6 +1400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/AkankshaRaj07/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
